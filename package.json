@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@dynatrace-oss/dynatrace-mcp-server": "^0.1.0"
+  }
+}
