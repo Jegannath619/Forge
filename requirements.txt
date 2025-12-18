@@ -1,0 +1,4 @@
+strands-agents
+mcp
+pymongo
+uv
